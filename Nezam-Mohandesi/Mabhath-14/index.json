@@ -108,7 +108,14 @@
       "title_fa": "دیگ، آب گرم‌کن و مخزن آب گرم تحت فشار",
       "start_page": 81,
       "directory": "Chapter-07-Boilers-Water-Heaters",
-      "tables": []
+      "tables": [
+        {
+          "id": "14-7-4-4",
+          "rows": 11,
+          "file": "table-14-7-4-4.json",
+          "verification": "pending_user_review"
+        }
+      ]
     },
     {
       "chapter": 8,
@@ -130,6 +137,30 @@
       "start_page": 117,
       "directory": "Chapter-10-Piping",
       "tables": [
+        {
+          "id": "14-10-3-3-th",
+          "rows": 5,
+          "file": "table-14-10-3-3-th.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-10-3-4-a",
+          "rows": 6,
+          "file": "table-14-10-3-4-a.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-10-3-6",
+          "rows": 5,
+          "file": "table-14-10-3-6.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-10-3-7-b",
+          "rows": 5,
+          "file": "table-14-10-3-7-b.json",
+          "verification": "pending_user_review"
+        },
         {
           "id": "14-10-4-4-b",
           "rows": 5,
@@ -188,6 +219,6 @@
       "directory": "Appendix-02-Glossary"
     }
   ],
-  "total_tables": 10,
-  "total_rows": 77
+  "total_tables": 15,
+  "total_rows": 109
 }
