@@ -1,0 +1,21 @@
+{
+  "chapter": 4,
+  "id": "14-4-2-2",
+  "title_fa": "اندازه روزنه‌های توری حفاظ دهانه ورود هوا",
+  "units": "mm",
+  "rows": [
+    {
+      "type_fa": "دهانه ورود هوا در ساختمان مسکونی",
+      "min": 6.5,
+      "max": 13
+    },
+    {
+      "type_fa": "دهانه ورود هوا در دیگر ساختمان‌ها",
+      "min": 6.5,
+      "max": 26
+    }
+  ],
+  "footnote_fa": "۱ میلی‌متر = ۰٫۰۳۹۴ اینچ",
+  "verification": "pending_user_review",
+  "source": "user photographs"
+}
