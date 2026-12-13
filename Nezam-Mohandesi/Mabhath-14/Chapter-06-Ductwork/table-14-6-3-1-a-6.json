@@ -1,0 +1,54 @@
+{
+  "id": "14-6-3-1-a-6",
+  "original_suffix": "الف (۶)",
+  "page": 68,
+  "title_fa": "طبقه‌بندی فشار کانال‌های هوا",
+  "units": {
+    "pressure_class_pa": "Pa",
+    "pressure_class_inwg": "inH2O",
+    "positive_inwg": "inH2O",
+    "suction_inwg": "inH2O"
+  },
+  "rows": [
+    {
+      "pressure_class_pa": 125,
+      "pressure_class_inwg": 0.5,
+      "positive_inwg": 0.5,
+      "suction_inwg": -0.5
+    },
+    {
+      "pressure_class_pa": 250,
+      "pressure_class_inwg": 1,
+      "positive_inwg": 1,
+      "suction_inwg": -1
+    },
+    {
+      "pressure_class_pa": 500,
+      "pressure_class_inwg": 2,
+      "positive_inwg": 2,
+      "suction_inwg": -2
+    },
+    {
+      "pressure_class_pa": 750,
+      "pressure_class_inwg": 3,
+      "positive_inwg": 3,
+      "suction_inwg": -3
+    },
+    {
+      "pressure_class_pa": 1000,
+      "pressure_class_inwg": 4,
+      "positive_inwg": 4,
+      "suction_inwg": null
+    }
+  ],
+  "related_requirements_fa": [
+    "طراحی و ساخت کانال رفت، برگشت و تخلیه متناسب با جریان هوای مورد نیاز و روش مهندسی مورد تأیید باشد.",
+    "اندازه‌گذاری با توجه به جریان و سرعت مناسب و محدودیت صدای فضا انجام شود.",
+    "امکان تنظیم میزان هوای انشعاب‌ها با روش مهندسی مورد تأیید یا دمپر پیش‌بینی شود.",
+    "اجزا، آویزها و تکیه‌گاه‌ها استحکام و دوام کافی داشته باشند.",
+    "طراحی و ساخت بر اساس طبقه‌بندی فشار و حداکثر فشار یا مکش هوا باشد."
+  ],
+  "chapter": 6,
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
