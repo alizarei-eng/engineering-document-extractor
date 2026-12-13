@@ -1,0 +1,106 @@
+{
+  "chapter": 10,
+  "id": "14-10-3-6",
+  "title_fa": "استاندارد شیر در تأسیسات گرمایی و سرمایی",
+  "columns": {
+    "cast_iron_flanged": "چدنی (فلنجی)",
+    "steel_flanged": "فولادی (فلنجی)",
+    "copper_alloy_threaded": "آلیاژ مس (دنده‌ای)"
+  },
+  "rows": [
+    {
+      "valve_type_fa": "کشویی",
+      "valve_type": "gate",
+      "cast_iron_flanged": [
+        "ISIRI 3363",
+        "EN 1171,558",
+        "ANSI/ASME B16.10",
+        "ISO 5996.7005 فلنج",
+        "JIS B2031"
+      ],
+      "steel_flanged": [
+        "EN 1984,1503,558",
+        "ANSI/ASME B16.10",
+        "JIS B2071"
+      ],
+      "copper_alloy_threaded": [
+        "EN 12288",
+        "ANSI/MSS SP-80",
+        "JIS B2011"
+      ]
+    },
+    {
+      "valve_type_fa": "کف فلزی",
+      "valve_type": "globe",
+      "cast_iron_flanged": [
+        "EN 13789,1092",
+        "ANSI/ASME B16.10",
+        "JIS B2031"
+      ],
+      "steel_flanged": [
+        "EN 13709",
+        "ANSI/ASME B16.10",
+        "JIS B2071"
+      ],
+      "copper_alloy_threaded": [
+        "BS 5154",
+        "ANSI/MSS SP-80",
+        "JIS B2011"
+      ]
+    },
+    {
+      "valve_type_fa": "یک طرفه",
+      "valve_type": "check",
+      "cast_iron_flanged": [
+        "ISIRI 4071",
+        "EN 12334/16767",
+        "ANSI/ASME B16.10",
+        "JIS B2031"
+      ],
+      "steel_flanged": [
+        "EN 13709/16767",
+        "ANSI/ASME B16.10",
+        "JIS B2071"
+      ],
+      "copper_alloy_threaded": [
+        "EN 12288",
+        "ANSI/ASTM B16.24",
+        "ANSI/MSS SP-80"
+      ]
+    },
+    {
+      "valve_type_fa": "سماوری",
+      "valve_type": "plug",
+      "cast_iron_flanged": [
+        "ANSI/ASME B16.10",
+        "ANSI/MSS SP-80"
+      ],
+      "steel_flanged": [
+        "NF EN 12304",
+        "BS ISO 7121",
+        "ANSI/ASME B16.10"
+      ],
+      "copper_alloy_threaded": null
+    },
+    {
+      "valve_type_fa": "پروانه‌ای",
+      "valve_type": "butterfly",
+      "cast_iron_flanged": [
+        "ISIRI 4841",
+        "EN 593, 1503",
+        "ANSI/ASME B16.10"
+      ],
+      "steel_flanged": [
+        "EN 593",
+        "ANSI/ASME B16.10"
+      ],
+      "copper_alloy_threaded": null
+    }
+  ],
+  "review_notes": [
+    "شناسه‌های استاندارد عین چاپ ثبت شده‌اند، از جمله ANSI/ASTM B16.24 و ISO 5996.7005؛ صحت یا اعتبار جاری استانداردها مستقلاً بررسی نشده است."
+  ],
+  "source": "user photographs",
+  "page": null,
+  "verification": "pending_user_review"
+}
