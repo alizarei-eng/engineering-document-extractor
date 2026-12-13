@@ -1,0 +1,117 @@
+{
+  "chapter": 10,
+  "id": "14-10-3-3-th",
+  "original_suffix": "ث",
+  "title_fa": "انتخاب لوله ترموپلاستیک تک‌لایه و چندلایه برای تأسیسات مکانیکی ساختمان",
+  "rows": [
+    {
+      "layer_type_fa": "تک لایه",
+      "layer_type": "single",
+      "pipe_type": "PEX",
+      "national": "13205-1,2,3,5",
+      "iso": "15875-1,2,3,5",
+      "european": [
+        "BS 7291-3",
+        "DIN 16892,16893"
+      ],
+      "ansi_astm": [
+        "F876",
+        "F877"
+      ]
+    },
+    {
+      "layer_type_fa": "تک لایه",
+      "layer_type": "single",
+      "pipe_type": "PE-RT Type2",
+      "national": "13252-1,2,3,5",
+      "iso": "22391-1,2,3,5",
+      "european": [
+        "DIN 16833,16834"
+      ],
+      "ansi_astm": [
+        "F2769",
+        "F2623"
+      ]
+    },
+    {
+      "layer_type_fa": "تک لایه",
+      "layer_type": "single",
+      "pipe_type": "C-PVC",
+      "national": "13251",
+      "iso": null,
+      "european": null,
+      "ansi_astm": [
+        "D2846",
+        "F441/F442"
+      ]
+    },
+    {
+      "layer_type_fa": "چند لایه",
+      "layer_type": "multi",
+      "pipe_type": "PEX/AL/PEX",
+      "national": "12753-1,2,3,5",
+      "iso": "21003-1,2,3,5",
+      "european": [
+        "DIN 16836,16837"
+      ],
+      "ansi_astm": [
+        "F1281"
+      ]
+    },
+    {
+      "layer_type_fa": "چند لایه",
+      "layer_type": "multi",
+      "pipe_type": "PE-RT/AL/PE-RT Type2",
+      "national": "12753-1,2,3,5",
+      "iso": "21003-1,2,3,5",
+      "european": [
+        "DIN 16836,16837"
+      ],
+      "ansi_astm": [
+        "F1282"
+      ]
+    }
+  ],
+  "service_life": {
+    "standard": "ISO 10508",
+    "total_years_as_printed": 50,
+    "temperature_profile": [
+      {
+        "temperature_c": 20,
+        "temperature_f": 68,
+        "duration": 14,
+        "duration_unit": "year"
+      },
+      {
+        "temperature_c": 60,
+        "temperature_f": 140,
+        "duration": 25,
+        "duration_unit": "year"
+      },
+      {
+        "temperature_c": 80,
+        "temperature_f": 176,
+        "duration": 10,
+        "duration_unit": "year"
+      },
+      {
+        "temperature_c": 90,
+        "temperature_f": 194,
+        "duration": 1,
+        "duration_unit": "year"
+      },
+      {
+        "temperature_c": 100,
+        "temperature_f": 212,
+        "duration": 100,
+        "duration_unit": "hour"
+      }
+    ]
+  },
+  "related_requirements_fa": [
+    "استفاده از دیگر لوله‌های ترموپلاستیک با شرایط بند ۱۴-۱۰-۳-۳ ث (۱) مشروط به انطباق فشار کار، دمای کار، عمر مفید و جزئیات با این بند مجاز است."
+  ],
+  "source": "user photographs",
+  "page": null,
+  "verification": "pending_user_review"
+}
