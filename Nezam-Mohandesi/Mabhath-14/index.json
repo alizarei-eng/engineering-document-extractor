@@ -1,0 +1,162 @@
+{
+  "subject": 14,
+  "title_fa": "تأسیسات مکانیکی",
+  "edition": 1396,
+  "edition_evidence": "اصلاحیه ارسالی؛ سال ویرایش صفحات اصلی هنوز مستقلاً تأیید نشده",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title_fa": "الزامات قانونی",
+      "start_page": 1,
+      "directory": "Chapter-01-Legal-Requirements",
+      "tables": []
+    },
+    {
+      "chapter": 2,
+      "title_fa": "تعاریف",
+      "start_page": 7,
+      "directory": "Chapter-02-Definitions",
+      "tables": []
+    },
+    {
+      "chapter": 3,
+      "title_fa": "مقررات کلی",
+      "start_page": 27,
+      "directory": "Chapter-03-General-Regulations",
+      "tables": []
+    },
+    {
+      "chapter": 4,
+      "title_fa": "تعویض هوا",
+      "start_page": 37,
+      "directory": "Chapter-04-Ventilation",
+      "tables": [
+        {
+          "id": "14-4-2-2",
+          "rows": 2,
+          "file": "table-14-4-2-2.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-4-4-4",
+          "rows": 40,
+          "file": "table-14-4-4-4.json",
+          "verification": "pending_user_review"
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title_fa": "تخلیه هوا",
+      "start_page": 45,
+      "directory": "Chapter-05-Air-Exhaust",
+      "tables": [
+        {
+          "id": "14-5-3-2-p",
+          "rows": 4,
+          "file": "table-14-5-3-2-p.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-5-6-2-b",
+          "rows": 4,
+          "file": "table-14-5-6-2-b.json",
+          "verification": "pending_user_review"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "title_fa": "کانال‌کشی",
+      "start_page": 65,
+      "directory": "Chapter-06-Ductwork",
+      "tables": []
+    },
+    {
+      "chapter": 7,
+      "title_fa": "دیگ، آب گرم‌کن و مخزن آب گرم تحت فشار",
+      "start_page": 81,
+      "directory": "Chapter-07-Boilers-Water-Heaters",
+      "tables": []
+    },
+    {
+      "chapter": 8,
+      "title_fa": "دستگاه‌های گرم کننده و خنک کننده ویژه",
+      "start_page": 95,
+      "directory": "Chapter-08-Heating-Cooling-Equipment",
+      "tables": []
+    },
+    {
+      "chapter": 9,
+      "title_fa": "تأمین هوای احتراق",
+      "start_page": 109,
+      "directory": "Chapter-09-Combustion-Air",
+      "tables": []
+    },
+    {
+      "chapter": 10,
+      "title_fa": "لوله‌کشی",
+      "start_page": 117,
+      "directory": "Chapter-10-Piping",
+      "tables": [
+        {
+          "id": "14-10-4-4-b",
+          "rows": 5,
+          "file": "table-14-10-4-4-b.json",
+          "verification": "pending_user_review"
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "title_fa": "دودکش",
+      "start_page": 135,
+      "directory": "Chapter-11-Chimneys",
+      "tables": []
+    },
+    {
+      "chapter": 12,
+      "title_fa": "ذخیره‌سازی و لوله‌کشی سوخت مایع",
+      "start_page": 149,
+      "directory": "Chapter-12-Liquid-Fuel",
+      "tables": []
+    },
+    {
+      "chapter": 13,
+      "title_fa": "تبرید",
+      "start_page": 165,
+      "directory": "Chapter-13-Refrigeration",
+      "tables": []
+    },
+    {
+      "chapter": 14,
+      "title_fa": "سیستم‌های خورشیدی",
+      "start_page": 189,
+      "directory": "Chapter-14-Solar-Systems",
+      "tables": []
+    },
+    {
+      "chapter": 15,
+      "title_fa": "کاهش فاصله مجاز",
+      "start_page": 193,
+      "directory": "Chapter-15-Clearance-Reduction",
+      "tables": []
+    }
+  ],
+  "appendices": [
+    {
+      "number": 1,
+      "title_fa": "استانداردهای مرجع",
+      "start_page": 197,
+      "directory": "Appendix-01-Standards"
+    },
+    {
+      "number": 2,
+      "title_fa": "واژه نامه فارسی - انگلیسی",
+      "start_page": 215,
+      "directory": "Appendix-02-Glossary"
+    }
+  ],
+  "total_tables": 5,
+  "total_rows": 55
+}
