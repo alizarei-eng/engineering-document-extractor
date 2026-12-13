@@ -1,0 +1,536 @@
+{
+  "chapter": 4,
+  "id": "14-4-4-4",
+  "title_fa": "کمینه مقدار هوای ورودی از بیرون و هوای تخلیه مورد نیاز فضاهای با کاربری مختلف",
+  "pages": [
+    41,
+    42
+  ],
+  "units": {
+    "outdoor_per_person": [
+      "L/s/person",
+      "cfm/person"
+    ],
+    "outdoor_per_area": [
+      "L/s/m²",
+      "cfm/ft²"
+    ],
+    "exhaust_per_area": [
+      "L/s/m²",
+      "cfm/ft²"
+    ],
+    "exhaust_per_room": [
+      "L/s",
+      "cfm"
+    ]
+  },
+  "rows": [
+    {
+      "category_fa": "مسکونی",
+      "space_fa": "اتاق",
+      "outdoor_per_person": [
+        7.1,
+        15
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "مسکونی",
+      "space_fa": "آشپزخانه",
+      "outdoor_per_person": null,
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": [
+        47,
+        100
+      ],
+      "notes_fa": "تخلیه مکانیکی"
+    },
+    {
+      "category_fa": "مسکونی",
+      "space_fa": "توالت و حمام",
+      "outdoor_per_person": null,
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": [
+        23.5,
+        50
+      ],
+      "notes_fa": "تخلیه طبیعی یا مکانیکی"
+    },
+    {
+      "category_fa": "مسکونی",
+      "space_fa": "پارکینگ",
+      "outdoor_per_person": null,
+      "outdoor_per_area": null,
+      "exhaust_per_area": [
+        4.1,
+        0.8
+      ],
+      "exhaust_per_room": null,
+      "notes_fa": "تخلیه طبیعی یا مکانیکی"
+    },
+    {
+      "category_fa": "اداری",
+      "space_fa": "اتاق دفتر",
+      "outdoor_per_person": [
+        7.1,
+        15
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "اداری",
+      "space_fa": "اتاق کنفرانس",
+      "outdoor_per_person": [
+        3.5,
+        7.5
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "اداری",
+      "space_fa": "پذیرش‌ها",
+      "outdoor_per_person": [
+        3.5,
+        7.5
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "هتل، خوابگاه",
+      "space_fa": "اتاق خواب",
+      "outdoor_per_person": [
+        4.7,
+        10
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "هتل، خوابگاه",
+      "space_fa": "سرسرا",
+      "outdoor_per_person": [
+        4.7,
+        10
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "هتل، خوابگاه",
+      "space_fa": "سالن کنفرانس",
+      "outdoor_per_person": [
+        3.5,
+        7.5
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "هتل، خوابگاه",
+      "space_fa": "حمام",
+      "outdoor_per_person": null,
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": [
+        23.5,
+        50
+      ],
+      "notes_fa": "تخلیه مکانیکی برای هر کابین دوش"
+    },
+    {
+      "category_fa": "هتل، خوابگاه",
+      "space_fa": "خوابگاه چند نفره",
+      "outdoor_per_person": [
+        4.7,
+        10
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "هتل، خوابگاه",
+      "space_fa": "اتاق نشیمن",
+      "outdoor_per_person": [
+        2.6,
+        5.5
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "اجتماعات",
+      "space_fa": "سالن اجتماعات",
+      "outdoor_per_person": [
+        3.5,
+        7.5
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "اجتماعات",
+      "space_fa": "مسجد",
+      "outdoor_per_person": [
+        4.7,
+        10
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "اجتماعات",
+      "space_fa": "سینما",
+      "outdoor_per_person": [
+        3.5,
+        7.5
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "اجتماعات",
+      "space_fa": "تئاتر",
+      "outdoor_per_person": [
+        3.5,
+        7.5
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "رستوران",
+      "space_fa": "سالن غذاخوری",
+      "outdoor_per_person": [
+        4.7,
+        10
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "رستوران",
+      "space_fa": "آشپزخانه",
+      "outdoor_per_person": null,
+      "outdoor_per_area": null,
+      "exhaust_per_area": [
+        3.5,
+        0.7
+      ],
+      "exhaust_per_room": null,
+      "notes_fa": "تخلیه مکانیکی"
+    },
+    {
+      "category_fa": "رستوران",
+      "space_fa": "کافه تریا",
+      "outdoor_per_person": [
+        4.7,
+        10
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "فروشگاه",
+      "space_fa": "طبقات",
+      "outdoor_per_person": [
+        7.1,
+        15
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "فروشگاه",
+      "space_fa": "زیرزمین",
+      "outdoor_per_person": [
+        7.1,
+        15
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "فروشگاه",
+      "space_fa": "انبار عمومی",
+      "outdoor_per_person": [
+        7.1,
+        15
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": [
+        0.3,
+        0.06
+      ],
+      "exhaust_per_room": null,
+      "notes_fa": "تخلیه مکانیکی"
+    },
+    {
+      "category_fa": "رختشوی‌خانه و خشک‌کن",
+      "space_fa": "سالن‌های عمومی",
+      "outdoor_per_person": [
+        11.8,
+        25
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "رختشوی‌خانه و خشک‌کن",
+      "space_fa": "انبار مواد شوینده",
+      "outdoor_per_person": [
+        7.1,
+        15
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": [
+        2.5,
+        0.5
+      ],
+      "exhaust_per_room": null,
+      "notes_fa": "تخلیه مکانیکی"
+    },
+    {
+      "category_fa": "رختشوی‌خانه و خشک‌کن",
+      "space_fa": "سالن خشک‌شویی",
+      "outdoor_per_person": [
+        14.1,
+        30
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": [
+        5,
+        1
+      ],
+      "exhaust_per_room": null,
+      "notes_fa": "تخلیه مکانیکی"
+    },
+    {
+      "category_fa": "ورزشگاه",
+      "space_fa": "جای تماشاچیان",
+      "outdoor_per_person": [
+        3.5,
+        7.5
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "ورزشگاه",
+      "space_fa": "فضای ورزشی",
+      "outdoor_per_person": [
+        7.1,
+        15
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "ورزشگاه",
+      "space_fa": "استخر بسته",
+      "outdoor_per_person": null,
+      "outdoor_per_area": [
+        2.5,
+        0.5
+      ],
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null,
+      "footnote": "*"
+    },
+    {
+      "category_fa": "فضای آموزشی",
+      "space_fa": "کلاس درس",
+      "outdoor_per_person": [
+        7.1,
+        15
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "فضای آموزشی",
+      "space_fa": "آزمایشگاه",
+      "outdoor_per_person": [
+        9.4,
+        20
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "فضای آموزشی",
+      "space_fa": "کتابخانه",
+      "outdoor_per_person": [
+        7.1,
+        15
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "فضای آموزشی",
+      "space_fa": "کارگاه",
+      "outdoor_per_person": [
+        9.4,
+        20
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": "تخلیه مکانیکی"
+    },
+    {
+      "category_fa": "فضای آموزشی",
+      "space_fa": "رخت‌کن",
+      "outdoor_per_person": null,
+      "outdoor_per_area": null,
+      "exhaust_per_area": [
+        2.5,
+        0.5
+      ],
+      "exhaust_per_room": null,
+      "notes_fa": "تخلیه مکانیکی"
+    },
+    {
+      "category_fa": "فضای عمومی",
+      "space_fa": "راهروها",
+      "outdoor_per_person": null,
+      "outdoor_per_area": [
+        0.3,
+        0.06
+      ],
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "فضای عمومی",
+      "space_fa": "رخت‌کن",
+      "outdoor_per_person": null,
+      "outdoor_per_area": null,
+      "exhaust_per_area": [
+        2.5,
+        0.5
+      ],
+      "exhaust_per_room": null,
+      "notes_fa": null
+    },
+    {
+      "category_fa": "فضای عمومی",
+      "space_fa": "توالت عمومی",
+      "outdoor_per_person": null,
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": [
+        33,
+        70
+      ],
+      "notes_fa": "تخلیه مکانیکی برای هر کابین توالت"
+    },
+    {
+      "category_fa": "فضاهای خاص",
+      "space_fa": "آرایشگاه",
+      "outdoor_per_person": [
+        4.7,
+        10
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": [
+        3,
+        0.6
+      ],
+      "exhaust_per_room": null,
+      "notes_fa": "تخلیه مکانیکی"
+    },
+    {
+      "category_fa": "فضاهای خاص",
+      "space_fa": "سالن زیبایی بانوان",
+      "outdoor_per_person": [
+        11.8,
+        25
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": [
+        3,
+        0.6
+      ],
+      "exhaust_per_room": null,
+      "notes_fa": "تخلیه مکانیکی"
+    },
+    {
+      "category_fa": "فضاهای خاص",
+      "space_fa": "فضای سیگار کشیدن",
+      "outdoor_per_person": [
+        28,
+        60
+      ],
+      "outdoor_per_area": null,
+      "exhaust_per_area": null,
+      "exhaust_per_room": null,
+      "notes_fa": "تخلیه مکانیکی"
+    }
+  ],
+  "footnotes_fa": {
+    "+": "در صورت وجود هوای دست دوم، تمام یا بخشی از هوای تخلیه مورد نیاز فضا می‌تواند از آن تأمین شود.",
+    "*": "این ارقام هوای مورد نیاز برای کنترل رطوبت را نشان نمی‌دهد. در صورت نیاز به هوای بیشتر، مقدار مازاد باید از هوای دست دوم یا هوای بیرون تأمین شود.",
+    "#": "هوای بیرون بر واحد سطح برای کاربری‌هایی که مشخص نشده در هوای سرانه نفرات و براساس واحد تصرف سطح سرانه معمول منظور شده است."
+  },
+  "review_notes": [
+    "صفحه نخست از توالی صفحه ۴۲ استنباط شده است.",
+    "ملاحظات کارگاه و رخت‌کن آموزشی نیازمند کنترل دوباره با اصل کتاب است."
+  ],
+  "verification": "pending_user_review",
+  "source": "user photographs"
+}
