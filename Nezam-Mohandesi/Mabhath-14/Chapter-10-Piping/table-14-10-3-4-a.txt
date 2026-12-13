@@ -1,0 +1,52 @@
+مبحث ۱۴ | جدول 14-10-3-4-a
+فیتینگ‌های لوله‌کشی فولادی
+============================================================
+chapter: 10
+original_suffix: الف
+columns: malleable_cast_iron_threaded: چدنی چکش‌خوار، دنده‌ای ؛ steel_threaded: فولادی، دنده‌ای ؛ steel_welded: فولادی، جوشی
+ضوابط مرتبط: فیتینگ باید از نظر جنس، ضخامت جدار و نوع اتصال برای لوله انتخاب‌شده و شرایط کار سیستم مناسب باشد. ؛ فیتینگ لوله‌کشی مسی باید از مس یا آلیاژ مس و مطابق یکی از استانداردهای ذکرشده باشد. ؛ در لوله‌کشی مسی تأسیسات گرمایی و سرمایی فقط فیتینگ بی‌درز مسی یا آلیاژ مس تا قطر خارجی ۵۴ میلی‌متر (۲ اینچ) کاربرد دارد.
+copper_fitting_standards: ISO 2016 ؛ EN 1254 ؛ ASME B16.15 ؛ ASME B16.18 ؛ ASME B16.22 ؛ ASME B16.24 ؛ ASME B16.26
+موارد نیازمند بررسی: ادامه بند مربوط به دمای بیش از ۱۲۰ درجه در تصویر ناقص است.
+منبع: user photographs
+صفحه: —
+اعتبارسنجی: pending_user_review
+
+داده‌های جدول
+
+ردیف 1
+خانواده استاندارد: استاندارد ملی
+malleable_cast_iron_threaded: —
+steel_threaded: —
+steel_welded: —
+
+ردیف 2
+خانواده استاندارد: ISO
+malleable_cast_iron_threaded: 49
+steel_threaded: 4145
+steel_welded: 3419
+
+ردیف 3
+خانواده استاندارد: EN
+malleable_cast_iron_threaded: 10242
+steel_threaded: 10241
+steel_welded: —
+
+ردیف 4
+خانواده استاندارد: DIN EN
+malleable_cast_iron_threaded: 10242
+steel_threaded: —
+steel_welded: —
+
+ردیف 5
+خانواده استاندارد: BS EN
+malleable_cast_iron_threaded: 10242
+steel_threaded: 10241
+steel_welded: 10253-1,2
+
+ردیف 6
+خانواده استاندارد: ANSI/ASME
+malleable_cast_iron_threaded: B16.3
+steel_threaded: B16.11
+steel_welded: B16.9
+
+— = مقدار نامشخص (null)، نه صفر. منبع: JSON موجود؛ نیازمند صحت‌سنجی نهایی.

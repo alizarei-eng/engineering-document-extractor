@@ -1,0 +1,42 @@
+مبحث ۱۴ | جدول 14-6-3-2-b
+کمترین ضخامت ورق برای ساخت کانال هوا با مقطع چهارگوش با کلاس فشار تا ۵۰۰ پاسکال
+============================================================
+original_suffix: ب
+صفحه: 69
+max_pressure_class_pa: 500
+max_pressure_class_inwg: 2
+dimension_fa: بزرگترین بعد مقطع کانال
+steel_types_fa: گالوانیزه ؛ زنگ‌ناپذیر
+standards_as_printed: ANSI/ SMACNA/ HVAC DUCT CONSTRUCTION STANARDS (15d) ؛ HVCA/ SPECIFICATION FOR SHEET METAL DUCTWORK (DW/144)
+ضوابط مرتبط: برای کلاس فشار بالاتر ضخامت طبق استانداردهای بند ۱۴-۶-۳-۲ الف محاسبه شود. ؛ استاندارد دیگر در صورت انطباق با استانداردهای مقرر و تأیید مجاز است.
+chapter: 6
+منبع: user photographs
+اعتبارسنجی: pending_user_review
+
+داده‌های جدول
+
+ردیف 1
+dimension_mm: min_exclusive: — ؛ max_inclusive: 750
+dimension_inch: کمینه: — ؛ بیشینه: 30 ؛ min_inclusive: بله ؛ max_inclusive: بله
+steel_mm: 0.6
+aluminum_mm: 1
+
+ردیف 2
+dimension_mm: min_exclusive: 750 ؛ max_inclusive: 1500
+dimension_inch: کمینه: 31 ؛ بیشینه: 60 ؛ min_inclusive: بله ؛ max_inclusive: بله
+steel_mm: 0.75
+aluminum_mm: 1.25
+
+ردیف 3
+dimension_mm: min_exclusive: 1500 ؛ max_inclusive: 2250
+dimension_inch: کمینه: 61 ؛ بیشینه: 90 ؛ min_inclusive: بله ؛ max_inclusive: بله
+steel_mm: 1
+aluminum_mm: 1.5
+
+ردیف 4
+dimension_mm: min_exclusive: 2250 ؛ max_inclusive: —
+dimension_inch: کمینه: 90 ؛ بیشینه: — ؛ min_inclusive: خیر ؛ max_inclusive: بله
+steel_mm: 1.25
+aluminum_mm: 1.75
+
+— = مقدار نامشخص (null)، نه صفر. منبع: JSON موجود؛ نیازمند صحت‌سنجی نهایی.

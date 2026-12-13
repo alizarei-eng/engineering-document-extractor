@@ -1,0 +1,53 @@
+مبحث ۱۴ | جدول 14-6-3-2-p
+کمترین ضخامت ورق فولادی برای ساخت کانال هوا با مقطع دایره با کلاس فشار تا ۵۰۰ پاسکال
+============================================================
+original_suffix: پ
+صفحه: —
+max_pressure_class_pa: 500
+max_pressure_class_inwg: 2
+steel_types_fa: گالوانیزه ؛ زنگ‌ناپذیر
+ضوابط مرتبط: برای کلاس فشار بالاتر ضخامت طبق استانداردهای بند ۱۴-۶-۳-۲ الف محاسبه شود. ؛ فیتینگ‌های فلزی مانند زانو، سه‌راه و تبدیل مطابق همان استانداردها ساخته شوند.
+موارد نیازمند بررسی: شماره صفحه در تصویر دیده نمی‌شود؛ احتمالاً ۷۰. علامت خط تیره در ستون اسپیرال به null تبدیل شده و صفر نیست.
+chapter: 6
+منبع: user photographs
+اعتبارسنجی: pending_user_review
+
+داده‌های جدول
+
+ردیف 1
+diameter_mm: min_exclusive: — ؛ max_inclusive: 200
+diameter_inch: کمینه: — ؛ بیشینه: 8 ؛ min_inclusive: بله ؛ max_inclusive: بله
+spiral_seam_thickness_mm: 0.5
+longitudinal_seam_thickness_mm: 0.6
+
+ردیف 2
+diameter_mm: min_exclusive: 200 ؛ max_inclusive: 600
+diameter_inch: کمینه: 9 ؛ بیشینه: 24 ؛ min_inclusive: بله ؛ max_inclusive: بله
+spiral_seam_thickness_mm: 0.6
+longitudinal_seam_thickness_mm: 0.75
+
+ردیف 3
+diameter_mm: min_exclusive: 600 ؛ max_inclusive: 900
+diameter_inch: کمینه: 25 ؛ بیشینه: 36 ؛ min_inclusive: بله ؛ max_inclusive: بله
+spiral_seam_thickness_mm: 0.75
+longitudinal_seam_thickness_mm: 1
+
+ردیف 4
+diameter_mm: min_exclusive: 900 ؛ max_inclusive: 1200
+diameter_inch: کمینه: 37 ؛ بیشینه: 48 ؛ min_inclusive: بله ؛ max_inclusive: بله
+spiral_seam_thickness_mm: —
+longitudinal_seam_thickness_mm: 1
+
+ردیف 5
+diameter_mm: min_exclusive: 1200 ؛ max_inclusive: 1800
+diameter_inch: کمینه: 49 ؛ بیشینه: 72 ؛ min_inclusive: بله ؛ max_inclusive: بله
+spiral_seam_thickness_mm: —
+longitudinal_seam_thickness_mm: 1.25
+
+ردیف 6
+diameter_mm: min_exclusive: 1800 ؛ max_inclusive: —
+diameter_inch: کمینه: 72 ؛ بیشینه: — ؛ min_inclusive: خیر ؛ max_inclusive: بله
+spiral_seam_thickness_mm: —
+longitudinal_seam_thickness_mm: 1.5
+
+— = مقدار نامشخص (null)، نه صفر. منبع: JSON موجود؛ نیازمند صحت‌سنجی نهایی.
