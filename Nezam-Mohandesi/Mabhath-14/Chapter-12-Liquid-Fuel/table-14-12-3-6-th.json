@@ -1,0 +1,83 @@
+{
+  "chapter": 12,
+  "id": "14-12-3-6-th",
+  "original_suffix": "ث",
+  "title_fa": "استانداردهای انتخاب شیر در لوله‌کشی سوخت مایع",
+  "rows": [
+    {
+      "valve_fa": "کشویی",
+      "material_fa": "برنجی یا برنزی",
+      "connection_fa": "دنده‌ای",
+      "national": null,
+      "international": null,
+      "european": [
+        "BS 5154"
+      ],
+      "japanese": [
+        "JIS B2011"
+      ]
+    },
+    {
+      "valve_fa": "کشویی",
+      "material_fa": "فولادی",
+      "connection_fa": "فلنجی",
+      "national": null,
+      "international": null,
+      "european": [
+        "DIN 3352-5"
+      ],
+      "japanese": null
+    },
+    {
+      "valve_fa": "کف فلزی",
+      "material_fa": "برنجی یا برنزی",
+      "connection_fa": "دنده‌ای",
+      "national": null,
+      "international": null,
+      "european": null,
+      "japanese": [
+        "JIS B2011"
+      ]
+    },
+    {
+      "valve_fa": "کف فلزی",
+      "material_fa": "فولادی",
+      "connection_fa": "فلنجی",
+      "national": null,
+      "international": null,
+      "european": null,
+      "japanese": [
+        "JIS B2071",
+        "JIS B2082"
+      ]
+    },
+    {
+      "valve_fa": "یک‌طرفه",
+      "material_fa": "برنجی یا برنزی",
+      "connection_fa": "دنده‌ای",
+      "national": null,
+      "international": null,
+      "european": null,
+      "japanese": [
+        "JIS B2011"
+      ]
+    },
+    {
+      "valve_fa": "یک‌طرفه",
+      "material_fa": "فولادی",
+      "connection_fa": "فلنجی",
+      "national": null,
+      "international": null,
+      "european": null,
+      "japanese": null
+    }
+  ],
+  "related_requirements_fa": [
+    "شیرها از جنس برنجی، برنزی یا فولادی باشند؛ شیر چدنی مجاز نیست.",
+    "شیرهای کشویی و کف فلزی باید از نوع درجا چرخ باشند.",
+    "اتصال لحیمی موئینگی در لوله‌کشی مسی باید از نوع لحیم‌کاری سخت باشد؛ مفتول متناسب با شرایط کار و نوع سوخت انتخاب شود."
+  ],
+  "page": null,
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
