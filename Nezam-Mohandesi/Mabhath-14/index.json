@@ -138,6 +138,12 @@
       "directory": "Chapter-10-Piping",
       "tables": [
         {
+          "id": "14-10-3-3-b",
+          "rows": 3,
+          "file": "table-14-10-3-3-b.json",
+          "verification": "pending_user_review"
+        },
+        {
           "id": "14-10-3-3-th",
           "rows": 5,
           "file": "table-14-10-3-3-th.json",
@@ -219,6 +225,6 @@
       "directory": "Appendix-02-Glossary"
     }
   ],
-  "total_tables": 15,
-  "total_rows": 109
+  "total_tables": 16,
+  "total_rows": 112
 }
