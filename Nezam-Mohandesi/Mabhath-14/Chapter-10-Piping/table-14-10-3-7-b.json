@@ -1,0 +1,70 @@
+{
+  "chapter": 10,
+  "id": "14-10-3-7-b",
+  "original_suffix": "ب",
+  "title_fa": "انتخاب اتصال لوله به لوله، لوله به فیتینگ و فیتینگ به فیتینگ",
+  "rows": [
+    {
+      "pipe_material_fa": "فولادی",
+      "connection_fa": "دنده‌ای",
+      "national": "1789",
+      "international": "ISO 7/1",
+      "european": [
+        "BS EN-10226"
+      ],
+      "other": [
+        "ANSI/ASME B31.1"
+      ]
+    },
+    {
+      "pipe_material_fa": "فولادی",
+      "connection_fa": "جوشی",
+      "national": null,
+      "international": null,
+      "european": [
+        "DIN 1910",
+        "BS 2633"
+      ],
+      "other": [
+        "ANSI/ASME B31.1"
+      ]
+    },
+    {
+      "pipe_material_fa": "مسی",
+      "connection_fa": "لحیمی موئینگی",
+      "national": null,
+      "international": "ISO 2016",
+      "european": null,
+      "other": [
+        "ANSI/ASME B16.22"
+      ]
+    },
+    {
+      "pipe_material_fa": "مسی",
+      "connection_fa": "فیتینگ فشاری",
+      "national": null,
+      "international": null,
+      "european": null,
+      "other": [
+        "ANSI/ASME B16.26"
+      ]
+    },
+    {
+      "pipe_material_fa": "ترموپلاستیک",
+      "connection_fa": "فشاری یا دنده‌ای",
+      "national": null,
+      "international": "ISO 21003-1,2,3,5",
+      "european": null,
+      "other": [
+        "ANSI/ASTM F877",
+        "ANSI/ASTM F1281/1282"
+      ]
+    }
+  ],
+  "review_notes": [
+    "سلول مشترک ANSI/ASME B31.1 برای هر دو نوع اتصال فولادی تکرار شده است."
+  ],
+  "source": "user photographs",
+  "page": null,
+  "verification": "pending_user_review"
+}
