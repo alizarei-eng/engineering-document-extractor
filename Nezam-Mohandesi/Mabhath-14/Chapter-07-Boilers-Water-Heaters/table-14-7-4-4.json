@@ -1,0 +1,117 @@
+{
+  "chapter": 7,
+  "id": "14-7-4-4",
+  "title_fa": "حداقل فاصله دیگ بخار یا دیگ آب گرم تا سقف یا هر مانع بالای دیگ",
+  "units": {
+    "clearance_mm": "mm",
+    "steam_capacity_kg_h": "kg/h",
+    "heating_surface_m2": "m²",
+    "fuel_input_kw": "kW"
+  },
+  "rows": [
+    {
+      "type_fa": "تمام دیگ‌هایی که روی پوسته بالای آن دریچه دسترسی وجود دارد، جز مواردی که در این جدول فاصله بیشتری در بالای آن‌ها در نظر گرفته شده است",
+      "top_access": true,
+      "clearance_mm": 900
+    },
+    {
+      "type_fa": "تمام دیگ‌هایی که روی پوسته بالای آن دریچه دسترسی وجود ندارد، جز دیگ‌های بخار پرفشار و مواردی که در این جدول فاصله بیشتری در بالای آن‌ها در نظر گرفته شده است",
+      "top_access": false,
+      "excludes_high_pressure_steam": true,
+      "clearance_mm": 600
+    },
+    {
+      "type_fa": "دیگ‌های بخار پرفشار با ظرفیت حداکثر ۲۲۷۰ کیلوگرم بخار در ساعت",
+      "boiler_type": "high_pressure_steam",
+      "parameter": "steam_capacity_kg_h",
+      "operator": "<=",
+      "threshold": 2270,
+      "clearance_mm": 900
+    },
+    {
+      "type_fa": "دیگ‌های بخار پرفشار با ظرفیت بیش از ۲۲۷۰ کیلوگرم بخار در ساعت",
+      "boiler_type": "high_pressure_steam",
+      "parameter": "steam_capacity_kg_h",
+      "operator": ">",
+      "threshold": 2270,
+      "clearance_mm": 2150
+    },
+    {
+      "type_fa": "دیگ‌های بخار پرفشار با سطح گرمایی حداکثر ۹۳ متر مربع",
+      "boiler_type": "high_pressure_steam",
+      "parameter": "heating_surface_m2",
+      "operator": "<=",
+      "threshold": 93,
+      "clearance_mm": 900
+    },
+    {
+      "type_fa": "دیگ‌های بخار پرفشار با سطح گرمایی بیش از ۹۳ متر مربع",
+      "boiler_type": "high_pressure_steam",
+      "parameter": "heating_surface_m2",
+      "operator": ">",
+      "threshold": 93,
+      "clearance_mm": 2150
+    },
+    {
+      "type_fa": "دیگ‌های بخار پرفشار با انرژی معادل سوخت ورودی حداکثر تا ۱۴۶۵ کیلووات",
+      "boiler_type": "high_pressure_steam",
+      "parameter": "fuel_input_kw",
+      "operator": "<=",
+      "threshold": 1465,
+      "clearance_mm": 900
+    },
+    {
+      "type_fa": "دیگ‌های بخار پرفشار با انرژی معادل سوخت ورودی بیش از ۱۴۶۵ کیلووات",
+      "boiler_type": "high_pressure_steam",
+      "parameter": "fuel_input_kw",
+      "operator": ">",
+      "threshold": 1465,
+      "clearance_mm": 2150
+    },
+    {
+      "type_fa": "دیگ‌های بخار کم فشار با ظرفیت بیش از ۲۲۷۰ کیلوگرم بخار در ساعت",
+      "boiler_type": "low_pressure_steam",
+      "parameter": "steam_capacity_kg_h",
+      "operator": ">",
+      "threshold": 2270,
+      "clearance_mm": 900
+    },
+    {
+      "type_fa": "دیگ‌های آب گرم و دیگ‌های بخار کم فشار با انرژی معادل سوخت ورودی بیش از ۱۴۶۵ کیلووات",
+      "boiler_types": [
+        "hot_water",
+        "low_pressure_steam"
+      ],
+      "parameter": "fuel_input_kw",
+      "operator": ">",
+      "threshold": 1465,
+      "clearance_mm": 900
+    },
+    {
+      "type_fa": "دیگ‌های آب گرم و دیگ‌های بخار کم فشار با سطح گرمایی بیش از ۹۳ متر مربع",
+      "boiler_types": [
+        "hot_water",
+        "low_pressure_steam"
+      ],
+      "parameter": "heating_surface_m2",
+      "operator": ">",
+      "threshold": 93,
+      "clearance_mm": 900
+    }
+  ],
+  "conversions_as_printed": {
+    "mm_to_ft": 0.00328,
+    "m2_to_ft2": 10.76,
+    "kg_to_lb": 2.205,
+    "W_to_BTU_h": 3.415
+  },
+  "related_requirements_fa": [
+    "بند ۱۴-۷-۴-۵ الف: کف محل نصب دیگ آب گرم یا بخار باید از جنس نسوختنی باشد."
+  ],
+  "review_notes": [
+    "یادداشت‌های دست‌نویس جزو متن رسمی ثبت نشده‌اند. برای شرایط هم‌زمان، موارد دارای فاصله بیشتر نباید با قاعده عمومی جایگزین شوند."
+  ],
+  "source": "user photographs",
+  "page": null,
+  "verification": "pending_user_review"
+}
