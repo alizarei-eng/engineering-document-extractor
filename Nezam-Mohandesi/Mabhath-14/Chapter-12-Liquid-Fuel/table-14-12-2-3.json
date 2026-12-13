@@ -1,0 +1,79 @@
+{
+  "chapter": 12,
+  "id": "14-12-2-3",
+  "title_fa": "استانداردهای انتخاب مخازن ذخیره و تغذیه سوخت مایع استوانه‌ای",
+  "rows": [
+    {
+      "tank_type_fa": "مخزن ذخیره افقی",
+      "material_fa": "فولادی",
+      "installation_fa": "دفنی",
+      "standard_type_fa": "ویژگی‌ها",
+      "national": "433",
+      "european": "BS/EN 12285-1",
+      "other": "UL58"
+    },
+    {
+      "tank_type_fa": "مخزن ذخیره افقی",
+      "material_fa": "فولادی",
+      "installation_fa": "روی زمین",
+      "standard_type_fa": "ویژگی‌ها",
+      "national": null,
+      "european": "BS/EN 12285-2",
+      "other": "UL 142"
+    },
+    {
+      "tank_type_fa": "مخزن تغذیه مشعل",
+      "material_fa": "فولادی",
+      "installation_fa": "روی زمین",
+      "standard_type_fa": "ایمنی",
+      "national": null,
+      "european": null,
+      "other": "UL 443"
+    },
+    {
+      "tank_type_fa": "مخزن تغذیه مشعل",
+      "material_fa": "فولادی",
+      "installation_fa": "روی زمین",
+      "standard_type_fa": "ویژگی‌ها",
+      "national": null,
+      "european": null,
+      "other": "UL 80"
+    },
+    {
+      "tank_type_fa": "مخزن ذخیره افقی یا مخزن تغذیه مشعل",
+      "material_fa": "پشم شیشه مسلح پلاستیکی",
+      "installation_fa": "دفنی",
+      "standard_type_fa": "ویژگی‌ها",
+      "national": null,
+      "european": null,
+      "other": "UL 1316"
+    },
+    {
+      "tank_type_fa": "مخزن ذخیره افقی یا مخزن تغذیه مشعل",
+      "material_fa": "پشم شیشه مسلح پلی‌استر",
+      "installation_fa": "دفنی",
+      "standard_type_fa": "ویژگی‌ها",
+      "national": null,
+      "european": null,
+      "other": "ASTM D4021"
+    }
+  ],
+  "related_requirements_fa": [
+    "۱۴-۱۲-۲-۲: در ساختمانی که تنها منبع انرژی گرمایی آن سوخت مایع است، گنجایش مخزن ذخیره دست کم معادل ۲۰ درصد مصرف سالانه سوخت باشد.",
+    "مخزن استوانه‌ای افقی طبق استاندارد دیگر در صورت مشابهت جنس، نوع ساخت و مشخصات فنی با استانداردهای جدول و تأیید مجاز است.",
+    "مخزن ذخیره یا تغذیه باید دریچه بازدید بالای مخزن داشته باشد که در حالت بسته کاملاً آب‌بند باشد.",
+    "مخزن غیرفلزی با کلیه اتصالات و دریچه دسترسی و بازدید باید یک‌تکه ساخته شود.",
+    "فشار بالای مخزن در شرایط عادی نباید از ۶٫۹ کیلوپاسکال نسبی و در شرایط اضطراری از ۱۷٫۲ کیلوپاسکال نسبی بیشتر شود."
+  ],
+  "annual_consumption_min_fraction": 0.2,
+  "pressure_limits_gauge_kpa": {
+    "normal": 6.9,
+    "emergency": 17.2
+  },
+  "review_notes": [
+    "انتهای بند فشار در پایین تصویر بریده است؛ حدود عددی خوانا ثبت شده‌اند."
+  ],
+  "page": null,
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
