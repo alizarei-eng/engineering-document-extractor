@@ -1,0 +1,59 @@
+{
+  "chapter": 11,
+  "id": "14-11-5-1-j",
+  "original_suffix": "ج",
+  "title_fa": "ضخامت ورق فولادی دودکش قائم فلزی",
+  "rows": [
+    {
+      "diameter_mm": {
+        "min": null,
+        "max": 356,
+        "min_inclusive": true,
+        "max_inclusive": true
+      },
+      "thickness_mm": 1.5
+    },
+    {
+      "diameter_mm": {
+        "min": 357,
+        "max": 406,
+        "min_inclusive": true,
+        "max_inclusive": true
+      },
+      "thickness_mm": 2
+    },
+    {
+      "diameter_mm": {
+        "min": 407,
+        "max": 457,
+        "min_inclusive": true,
+        "max_inclusive": true
+      },
+      "thickness_mm": 2.5
+    },
+    {
+      "diameter_mm": {
+        "min": 457,
+        "max": null,
+        "min_inclusive": false,
+        "max_inclusive": true
+      },
+      "thickness_mm": 3.5
+    }
+  ],
+  "conversions_as_printed": {
+    "mm_to_inch": 0.0394
+  },
+  "related_requirements_fa": [
+    "انتهای بالایی با کلاهک مناسب در برابر باران و برف حفاظت شود.",
+    "دودکش قائم فلزی از ورق فولادی سیاه و تقویت با پروفیل فولادی ساخته شود؛ اتصال پیچ و مهره، میخ پرچ یا جوشی مجاز است.",
+    "بست‌ها و تکیه‌گاه‌ها در برابر دما مقاوم و مناسب تحمل وزن، انقباض و انبساط، باد و زلزله باشند.",
+    "ضخامت جدول برای دودکش قائم فلزی دستگاه‌های سوخت مایع یا گاز با دمای پایین است.",
+    "اگر دمای محصولات احتراق در نقطه ورود به دودکش کمتر از ۱۶۵ درجه سلسیوس باشد، سطح داخلی با مصالح مقاوم در برابر چگالش بخار آب و اسید مانند فولاد زنگ‌ناپذیر حفاظت شود.",
+    "امکان انبساط و انقباض ناشی از گرما و سرما پیش‌بینی شود."
+  ],
+  "condensation_protection_below_c": 165,
+  "page": null,
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
