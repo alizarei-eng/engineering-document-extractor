@@ -1,0 +1,36 @@
+{
+  "chapter": 12,
+  "id": "14-12-2-5",
+  "title_fa": "کمترین فاصله مخزن روی زمین از ساختمان و محدوده محوطه (ملک)",
+  "rows": [
+    {
+      "capacity_l": {
+        "min": null,
+        "max": 1000
+      },
+      "building_and_public_road_m": 3,
+      "property_boundary_m": 3
+    },
+    {
+      "capacity_l": {
+        "min": 1001,
+        "max": 2500
+      },
+      "building_and_public_road_m": 3,
+      "property_boundary_m": 5
+    }
+  ],
+  "related_requirements_fa": [
+    "فاصله مخزن سوخت مایع از مخزن گاز مایع نباید کمتر از ۶ متر (۲۰ فوت) باشد.",
+    "مخزن روی زمین خارج ساختمان باید روی پی مستحکم بتنی یا دیگر مواد ساختمانی نسوختنی، مطمئن و استوار نصب شود.",
+    "مخزن روی زمین باید مجهز به وسیله اندازه‌گیری مقدار مایع، لوله پرکن، لوله هواکش و شیر تخلیه باشد.",
+    "قطر اسمی هواکش دست کم مطابق جدول ۱۴-۱۲-۳-۲ باشد."
+  ],
+  "conversions_as_printed": {
+    "m_to_ft": 3.28,
+    "l_to_gallon": 0.264
+  },
+  "page": null,
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
