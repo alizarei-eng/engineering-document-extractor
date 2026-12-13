@@ -1,0 +1,69 @@
+{
+  "chapter": 10,
+  "id": "14-10-3-4-a",
+  "original_suffix": "الف",
+  "title_fa": "فیتینگ‌های لوله‌کشی فولادی",
+  "columns": {
+    "malleable_cast_iron_threaded": "چدنی چکش‌خوار، دنده‌ای",
+    "steel_threaded": "فولادی، دنده‌ای",
+    "steel_welded": "فولادی، جوشی"
+  },
+  "rows": [
+    {
+      "standard_family": "استاندارد ملی",
+      "malleable_cast_iron_threaded": null,
+      "steel_threaded": null,
+      "steel_welded": null
+    },
+    {
+      "standard_family": "ISO",
+      "malleable_cast_iron_threaded": "49",
+      "steel_threaded": "4145",
+      "steel_welded": "3419"
+    },
+    {
+      "standard_family": "EN",
+      "malleable_cast_iron_threaded": "10242",
+      "steel_threaded": "10241",
+      "steel_welded": null
+    },
+    {
+      "standard_family": "DIN EN",
+      "malleable_cast_iron_threaded": "10242",
+      "steel_threaded": null,
+      "steel_welded": null
+    },
+    {
+      "standard_family": "BS EN",
+      "malleable_cast_iron_threaded": "10242",
+      "steel_threaded": "10241",
+      "steel_welded": "10253-1,2"
+    },
+    {
+      "standard_family": "ANSI/ASME",
+      "malleable_cast_iron_threaded": "B16.3",
+      "steel_threaded": "B16.11",
+      "steel_welded": "B16.9"
+    }
+  ],
+  "related_requirements_fa": [
+    "فیتینگ باید از نظر جنس، ضخامت جدار و نوع اتصال برای لوله انتخاب‌شده و شرایط کار سیستم مناسب باشد.",
+    "فیتینگ لوله‌کشی مسی باید از مس یا آلیاژ مس و مطابق یکی از استانداردهای ذکرشده باشد.",
+    "در لوله‌کشی مسی تأسیسات گرمایی و سرمایی فقط فیتینگ بی‌درز مسی یا آلیاژ مس تا قطر خارجی ۵۴ میلی‌متر (۲ اینچ) کاربرد دارد."
+  ],
+  "copper_fitting_standards": [
+    "ISO 2016",
+    "EN 1254",
+    "ASME B16.15",
+    "ASME B16.18",
+    "ASME B16.22",
+    "ASME B16.24",
+    "ASME B16.26"
+  ],
+  "review_notes": [
+    "ادامه بند مربوط به دمای بیش از ۱۲۰ درجه در تصویر ناقص است."
+  ],
+  "source": "user photographs",
+  "page": null,
+  "verification": "pending_user_review"
+}
