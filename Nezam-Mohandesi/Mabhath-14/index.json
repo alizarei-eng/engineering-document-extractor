@@ -168,9 +168,21 @@
           "verification": "pending_user_review"
         },
         {
+          "id": "14-10-4-2-b",
+          "rows": 11,
+          "file": "table-14-10-4-2-b.json",
+          "verification": "pending_user_review"
+        },
+        {
           "id": "14-10-4-4-b",
           "rows": 5,
           "file": "table-14-10-4-4-b.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-10-6-2-a",
+          "rows": 6,
+          "file": "table-14-10-6-2-a.json",
           "verification": "pending_user_review"
         }
       ]
@@ -180,7 +192,20 @@
       "title_fa": "دودکش",
       "start_page": 135,
       "directory": "Chapter-11-Chimneys",
-      "tables": []
+      "tables": [
+        {
+          "id": "14-11-5-1-j",
+          "rows": 4,
+          "file": "table-14-11-5-1-j.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-11-8-2-b",
+          "rows": 4,
+          "file": "table-14-11-8-2-b.json",
+          "verification": "pending_user_review"
+        }
+      ]
     },
     {
       "chapter": 12,
@@ -188,6 +213,12 @@
       "start_page": 149,
       "directory": "Chapter-12-Liquid-Fuel",
       "tables": [
+        {
+          "id": "14-12-2-3",
+          "rows": 6,
+          "file": "table-14-12-2-3.json",
+          "verification": "pending_user_review"
+        },
         {
           "id": "14-12-2-5",
           "rows": 2,
@@ -270,6 +301,6 @@
       "directory": "Appendix-02-Glossary"
     }
   ],
-  "total_tables": 23,
-  "total_rows": 153
+  "total_tables": 28,
+  "total_rows": 184
 }
