@@ -1,0 +1,76 @@
+{
+  "chapter": 5,
+  "id": "14-5-6-2-b",
+  "original_suffix": "ب",
+  "title_fa": "کمینه مقدار تخلیه هوای هودهای آشپزخانه",
+  "source_type": "errata",
+  "edition": 1396,
+  "units": [
+    "L/s/m",
+    "cfm/ft"
+  ],
+  "rows": [
+    {
+      "equipment_fa": "دستگاه پخت با سوخت جامد، منقل زغالی کباب، دستگاه‌های مشابه دیگر (با روغن و چربی)",
+      "three_sided": [
+        853,
+        550
+      ],
+      "four_sided_single_row": [
+        1085,
+        700
+      ],
+      "four_sided_double_row_per_row": [
+        853,
+        550
+      ]
+    },
+    {
+      "equipment_fa": "سرخ‌کن، کباب‌پز گازی، دستگاه‌های مشابه دیگر با دمای بالا (با روغن و چربی)",
+      "three_sided": [
+        620,
+        400
+      ],
+      "four_sided_single_row": [
+        930,
+        600
+      ],
+      "four_sided_double_row_per_row": [
+        620,
+        400
+      ]
+    },
+    {
+      "equipment_fa": "اجاق گاز، پلوپز، دستگاه‌های مشابه دیگر با دمای متوسط (با روغن و چربی)",
+      "three_sided": [
+        465,
+        300
+      ],
+      "four_sided_single_row": [
+        775,
+        500
+      ],
+      "four_sided_double_row_per_row": [
+        465,
+        300
+      ]
+    },
+    {
+      "equipment_fa": "گرم‌خانه، دم‌کن، دستگاه‌های مشابه دیگر با دمای پایین (بدون روغن و چربی)",
+      "three_sided": [
+        310,
+        200
+      ],
+      "four_sided_single_row": [
+        620,
+        400
+      ],
+      "four_sided_double_row_per_row": [
+        310,
+        200
+      ]
+    }
+  ],
+  "verification": "pending_user_review",
+  "source": "user photographs"
+}
