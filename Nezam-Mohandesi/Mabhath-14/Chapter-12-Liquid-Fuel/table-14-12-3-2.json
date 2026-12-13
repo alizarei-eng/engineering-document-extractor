@@ -1,0 +1,61 @@
+{
+  "chapter": 12,
+  "id": "14-12-3-2",
+  "page": 158,
+  "title_fa": "کمینه قطر اسمی لوله هواکش مخزن سوخت مایع",
+  "rows": [
+    {
+      "capacity_l": {
+        "min": null,
+        "max": 2000
+      },
+      "nominal_mm": 32,
+      "nominal_inch": 1.25
+    },
+    {
+      "capacity_l": {
+        "min": 2001,
+        "max": 11350
+      },
+      "nominal_mm": 40,
+      "nominal_inch": 1.5
+    },
+    {
+      "capacity_l": {
+        "min": 11351,
+        "max": 37800
+      },
+      "nominal_mm": 50,
+      "nominal_inch": 2
+    },
+    {
+      "capacity_l": {
+        "min": 37801,
+        "max": 75600
+      },
+      "nominal_mm": 65,
+      "nominal_inch": 2.5
+    },
+    {
+      "capacity_l": {
+        "min": 75601,
+        "max": 132300
+      },
+      "nominal_mm": 80,
+      "nominal_inch": 3
+    }
+  ],
+  "related_requirements_fa": [
+    "روی لوله هواکش مخزن نباید شیر یا هیچ مانع دیگری نصب شود.",
+    "دهانه انتهایی خارج ساختمان باشد؛ فاصله افقی از بازشو دست کم ۳ متر (۱۰ فوت).",
+    "دهانه با کلاهک دارای توری مقاوم در برابر عوامل جوی حفاظت شود؛ سطح آزاد کلاهک دست کم برابر سطح مقطع لوله هواکش و ابعاد سوراخ توری حداقل ۵ میلی‌متر (۰٫۲ اینچ)."
+  ],
+  "review_notes": [
+    "بخشی از ضوابط بالای جدول زیر انگشت پوشیده است؛ متن ناقص وارد نشده است."
+  ],
+  "conversions_as_printed": {
+    "l_to_gallon": 0.264
+  },
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
