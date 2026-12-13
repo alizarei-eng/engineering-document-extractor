@@ -1,0 +1,121 @@
+{
+  "id": "14-6-7-3-a",
+  "original_suffix": "الف",
+  "page": 77,
+  "title_fa": "کمینه مقاومت گرمایی عایق کانال هوا در خارج از ساختمان در تأسیسات گرمایی و سرمایی",
+  "units": {
+    "R_si": "m².K/W",
+    "R_us": "h.ft².°F/BTU"
+  },
+  "base_temperature_c": 18.3,
+  "base_temperature_f": 65,
+  "rows": [
+    {
+      "cooling": {
+        "degree_days_label_fa": "زیر ۵۰۰",
+        "ADDC": {
+          "min": null,
+          "max": 500,
+          "min_inclusive": true,
+          "max_inclusive": false
+        },
+        "R_si": 0.581,
+        "R_us": 3.3
+      },
+      "heating": {
+        "degree_days_label_fa": "زیر ۱۵۰۰",
+        "ADDH": {
+          "min": null,
+          "max": 1500,
+          "min_inclusive": true,
+          "max_inclusive": false
+        },
+        "R_si": 0.581,
+        "R_us": 3.3
+      }
+    },
+    {
+      "cooling": {
+        "degree_days_label_fa": "۵۰۱ تا ۱۱۵۰",
+        "ADDC": {
+          "min": 501,
+          "max": 1150,
+          "min_inclusive": true,
+          "max_inclusive": true
+        },
+        "R_si": 0.881,
+        "R_us": 5
+      },
+      "heating": {
+        "degree_days_label_fa": "۱۵۰۱ تا ۴۵۰۰",
+        "ADDH": {
+          "min": 1501,
+          "max": 4500,
+          "min_inclusive": true,
+          "max_inclusive": true
+        },
+        "R_si": 0.881,
+        "R_us": 5
+      }
+    },
+    {
+      "cooling": {
+        "degree_days_label_fa": "۱۱۵۱ تا ۲۰۰۰",
+        "ADDC": {
+          "min": 1151,
+          "max": 2000,
+          "min_inclusive": true,
+          "max_inclusive": true
+        },
+        "R_si": 1.145,
+        "R_us": 6.5
+      },
+      "heating": {
+        "degree_days_label_fa": "۴۵۰۱ تا ۷۵۰۰",
+        "ADDH": {
+          "min": 4501,
+          "max": 7500,
+          "min_inclusive": true,
+          "max_inclusive": true
+        },
+        "R_si": 1.145,
+        "R_us": 6.5
+      }
+    },
+    {
+      "cooling": {
+        "degree_days_label_fa": "بالاتر از ۲۰۰۱",
+        "ADDC": {
+          "min": 2001,
+          "max": null,
+          "min_inclusive": false,
+          "max_inclusive": true
+        },
+        "R_si": 1.409,
+        "R_us": 8
+      },
+      "heating": {
+        "degree_days_label_fa": "بالاتر از ۷۵۰۱",
+        "ADDH": {
+          "min": 7501,
+          "max": null,
+          "min_inclusive": false,
+          "max_inclusive": true
+        },
+        "R_si": 1.409,
+        "R_us": 8
+      }
+    }
+  ],
+  "footnote_fa": "روز درجه سرمایی و گرمایی سالانه با دمای مبنای ۱۸٫۳ درجه سلسیوس (۶۵ درجه فارنهایت).",
+  "related_requirements_fa": [
+    "کانال خارج ساختمان در تماس مستقیم با هوای آزاد باید حداقل مقاومت جدول را داشته باشد.",
+    "روی عایق‌های خارج کانال‌ها (به جز فوم پلی‌یورتان پاششی) و کانال‌های انعطاف‌پذیر پیش‌عایق‌شده، مقاومت حرارتی و شاخص‌های پیشروی شعله و گسترش دود به صورت پاک‌نشدنی در فواصل حداکثر ۹۰۰ میلی‌متر (۳۶ اینچ) درج شود."
+  ],
+  "review_notes": [
+    "عبارات زیر ۵۰۰، زیر ۱۵۰۰، بالاتر از ۲۰۰۱ و بالاتر از ۷۵۰۱ عیناً حفظ شده‌اند؛ مقادیر مرزی حذف‌شده نباید خودکار اصلاح شوند."
+  ],
+  "chapter": 6,
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
