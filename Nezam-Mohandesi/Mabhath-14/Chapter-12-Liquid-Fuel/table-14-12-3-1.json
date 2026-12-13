@@ -1,0 +1,67 @@
+{
+  "chapter": 12,
+  "id": "14-12-3-1",
+  "page": 157,
+  "title_fa": "بیشینه فاصله دو تکیه‌گاه مجاور در لوله‌کشی فولادی و مسی",
+  "rows": [
+    {
+      "nominal_mm": 20,
+      "nominal_inch": 0.75,
+      "steel_max_spacing_m": 2.1,
+      "copper_max_spacing_m": 1.5
+    },
+    {
+      "nominal_mm": 25,
+      "nominal_inch": 1,
+      "steel_max_spacing_m": 2.1,
+      "copper_max_spacing_m": 1.8
+    },
+    {
+      "nominal_mm": 32,
+      "nominal_inch": 1.25,
+      "steel_max_spacing_m": 2.1,
+      "copper_max_spacing_m": 2.1
+    },
+    {
+      "nominal_mm": 40,
+      "nominal_inch": 1.5,
+      "steel_max_spacing_m": 2.7,
+      "copper_max_spacing_m": 2.4
+    },
+    {
+      "nominal_mm": 50,
+      "nominal_inch": 2,
+      "steel_max_spacing_m": 3,
+      "copper_max_spacing_m": 2.4
+    },
+    {
+      "nominal_mm": 65,
+      "nominal_inch": 2.5,
+      "steel_max_spacing_m": 3.4,
+      "copper_max_spacing_m": 2.7
+    },
+    {
+      "nominal_mm": 80,
+      "nominal_inch": 3,
+      "steel_max_spacing_m": 3.7,
+      "copper_max_spacing_m": 3
+    },
+    {
+      "nominal_mm": 100,
+      "nominal_inch": 4,
+      "steel_max_spacing_m": 4.3,
+      "copper_max_spacing_m": 3.7
+    }
+  ],
+  "related_requirements_fa": [
+    "لوله و اجزای مدفون دست کم در عمق ۴۵۰ میلی‌متر (۱۸ اینچ) از سطح زمین قرار گیرند و در برابر رطوبت و خوردگی حفاظت شوند.",
+    "در زمین با سطح آب زیرزمینی بالا یا معرض سیل، اجزا در برابر نیروهای هیدرواستاتیک و هیدرودینامیک مقاوم و ثابت شوند.",
+    "مسیر لوله زیرزمینی دست کم ۵۰۰ میلی‌متر (۲۰ اینچ) از اسکلت ساختمان فاصله داشته باشد و زیر لوله خارج از خط ۴۵ درجه رسم شده از سطح باربر پی قرار گیرد.",
+    "پیش از انتخاب مسیر و نقاط تکیه‌گاه و بست، انقباض و انبساط پیش‌بینی شود."
+  ],
+  "conversions_as_printed": {
+    "m_to_ft": 3.28
+  },
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
