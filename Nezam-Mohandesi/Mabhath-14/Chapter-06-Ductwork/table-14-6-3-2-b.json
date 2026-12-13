@@ -1,0 +1,82 @@
+{
+  "id": "14-6-3-2-b",
+  "original_suffix": "ب",
+  "page": 69,
+  "title_fa": "کمترین ضخامت ورق برای ساخت کانال هوا با مقطع چهارگوش با کلاس فشار تا ۵۰۰ پاسکال",
+  "max_pressure_class_pa": 500,
+  "max_pressure_class_inwg": 2,
+  "dimension_fa": "بزرگترین بعد مقطع کانال",
+  "rows": [
+    {
+      "dimension_mm": {
+        "min_exclusive": null,
+        "max_inclusive": 750
+      },
+      "dimension_inch": {
+        "min": null,
+        "max": 30,
+        "min_inclusive": true,
+        "max_inclusive": true
+      },
+      "steel_mm": 0.6,
+      "aluminum_mm": 1
+    },
+    {
+      "dimension_mm": {
+        "min_exclusive": 750,
+        "max_inclusive": 1500
+      },
+      "dimension_inch": {
+        "min": 31,
+        "max": 60,
+        "min_inclusive": true,
+        "max_inclusive": true
+      },
+      "steel_mm": 0.75,
+      "aluminum_mm": 1.25
+    },
+    {
+      "dimension_mm": {
+        "min_exclusive": 1500,
+        "max_inclusive": 2250
+      },
+      "dimension_inch": {
+        "min": 61,
+        "max": 90,
+        "min_inclusive": true,
+        "max_inclusive": true
+      },
+      "steel_mm": 1,
+      "aluminum_mm": 1.5
+    },
+    {
+      "dimension_mm": {
+        "min_exclusive": 2250,
+        "max_inclusive": null
+      },
+      "dimension_inch": {
+        "min": 90,
+        "max": null,
+        "min_inclusive": false,
+        "max_inclusive": true
+      },
+      "steel_mm": 1.25,
+      "aluminum_mm": 1.75
+    }
+  ],
+  "steel_types_fa": [
+    "گالوانیزه",
+    "زنگ‌ناپذیر"
+  ],
+  "standards_as_printed": [
+    "ANSI/ SMACNA/ HVAC DUCT CONSTRUCTION STANARDS (15d)",
+    "HVCA/ SPECIFICATION FOR SHEET METAL DUCTWORK (DW/144)"
+  ],
+  "related_requirements_fa": [
+    "برای کلاس فشار بالاتر ضخامت طبق استانداردهای بند ۱۴-۶-۳-۲ الف محاسبه شود.",
+    "استاندارد دیگر در صورت انطباق با استانداردهای مقرر و تأیید مجاز است."
+  ],
+  "chapter": 6,
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
