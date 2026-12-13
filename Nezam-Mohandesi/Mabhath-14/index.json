@@ -187,14 +187,52 @@
       "title_fa": "ذخیره‌سازی و لوله‌کشی سوخت مایع",
       "start_page": 149,
       "directory": "Chapter-12-Liquid-Fuel",
-      "tables": []
+      "tables": [
+        {
+          "id": "14-12-2-5",
+          "rows": 2,
+          "file": "table-14-12-2-5.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-12-3-1",
+          "rows": 8,
+          "file": "table-14-12-3-1.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-12-3-2",
+          "rows": 5,
+          "file": "table-14-12-3-2.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-12-3-6-p",
+          "rows": 9,
+          "file": "table-14-12-3-6-p.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-12-3-6-th",
+          "rows": 6,
+          "file": "table-14-12-3-6-th.json",
+          "verification": "pending_user_review"
+        }
+      ]
     },
     {
       "chapter": 13,
       "title_fa": "تبرید",
       "start_page": 165,
       "directory": "Chapter-13-Refrigeration",
-      "tables": []
+      "tables": [
+        {
+          "id": "14-13-4-2-t-1",
+          "rows": 4,
+          "file": "table-14-13-4-2-t-1.json",
+          "verification": "pending_user_review"
+        }
+      ]
     },
     {
       "chapter": 14,
@@ -208,7 +246,14 @@
       "title_fa": "کاهش فاصله مجاز",
       "start_page": 193,
       "directory": "Chapter-15-Clearance-Reduction",
-      "tables": []
+      "tables": [
+        {
+          "id": "14-15-1",
+          "rows": 7,
+          "file": "table-14-15-1.json",
+          "verification": "pending_user_review"
+        }
+      ]
     }
   ],
   "appendices": [
@@ -225,6 +270,6 @@
       "directory": "Appendix-02-Glossary"
     }
   ],
-  "total_tables": 16,
-  "total_rows": 112
+  "total_tables": 23,
+  "total_rows": 153
 }
