@@ -1,0 +1,87 @@
+{
+  "chapter": 10,
+  "id": "14-10-4-2-b",
+  "original_suffix": "ب",
+  "page": 128,
+  "title_fa": "بیشینه فاصله دو تکیه‌گاه مجاور در لوله‌کشی افقی فولادی و مسی به متر",
+  "rows": [
+    {
+      "nominal_mm": 20,
+      "nominal_inch": 0.75,
+      "steel_max_spacing_m": 2.1,
+      "copper_max_spacing_m": 1.5
+    },
+    {
+      "nominal_mm": 25,
+      "nominal_inch": 1,
+      "steel_max_spacing_m": 2.1,
+      "copper_max_spacing_m": 1.8
+    },
+    {
+      "nominal_mm": 32,
+      "nominal_inch": 1.25,
+      "steel_max_spacing_m": 2.1,
+      "copper_max_spacing_m": 2.1
+    },
+    {
+      "nominal_mm": 40,
+      "nominal_inch": 1.5,
+      "steel_max_spacing_m": 2.7,
+      "copper_max_spacing_m": 2.4
+    },
+    {
+      "nominal_mm": 50,
+      "nominal_inch": 2,
+      "steel_max_spacing_m": 3,
+      "copper_max_spacing_m": 2.4
+    },
+    {
+      "nominal_mm": 65,
+      "nominal_inch": 2.5,
+      "steel_max_spacing_m": 3.4,
+      "copper_max_spacing_m": 2.7
+    },
+    {
+      "nominal_mm": 80,
+      "nominal_inch": 3,
+      "steel_max_spacing_m": 3.7,
+      "copper_max_spacing_m": 3
+    },
+    {
+      "nominal_mm": 100,
+      "nominal_inch": 4,
+      "steel_max_spacing_m": 4.3,
+      "copper_max_spacing_m": 3.7
+    },
+    {
+      "nominal_mm": 150,
+      "nominal_inch": 6,
+      "steel_max_spacing_m": 5.2,
+      "copper_max_spacing_m": 4.3
+    },
+    {
+      "nominal_mm": 200,
+      "nominal_inch": 8,
+      "steel_max_spacing_m": 5.8,
+      "copper_max_spacing_m": 4.9
+    },
+    {
+      "nominal_mm": 250,
+      "nominal_inch": 10,
+      "steel_max_spacing_m": 6.1,
+      "copper_max_spacing_m": 5.5
+    }
+  ],
+  "related_requirements_fa": [
+    "تکیه‌گاه‌ها مناسب و در موقعیت مناسب به ساختمان متصل شوند؛ بار سیستم و زلزله را تحمل کنند.",
+    "بست‌ها امکان انبساط و انقباض سیستم را فراهم کنند.",
+    "فاصله تکیه‌گاه‌ها مانع تنش بیش از حد مجاز شود.",
+    "برای جلوگیری از انتقال ارتعاش دستگاه به ساختمان، در محل اتصال لوله به دستگاه و روی لوله‌ها، بست‌ها و آویزها در نقاط مناسب لرزه‌گیر مورد تأیید نصب شود.",
+    "اتصال آب تغذیه از شبکه آب آشامیدنی مطابق مبحث شانزدهم باشد."
+  ],
+  "review_notes": [
+    "بخش‌هایی از متن بالای جدول زیر انگشت است؛ فقط مفاهیم خوانا ثبت شده‌اند."
+  ],
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
