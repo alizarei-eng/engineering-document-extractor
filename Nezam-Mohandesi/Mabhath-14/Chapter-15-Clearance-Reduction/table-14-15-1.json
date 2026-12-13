@@ -1,0 +1,168 @@
+{
+  "chapter": 15,
+  "id": "14-15-1",
+  "page": 198,
+  "title_fa": "روش‌های کاهش فاصله مجاز",
+  "units": "mm",
+  "baseline_clearance_mm": [
+    900,
+    450,
+    230,
+    150
+  ],
+  "columns_fa": {
+    "above": "سطوح افقی از مواد و مصالح سوختنی در بالای سطوح گرم",
+    "below_or_vertical": "سطوح افقی از مواد و مصالح سوختنی در زیر سطوح گرم یا سطوح قائم در مجاورت سطوح گرم"
+  },
+  "rows": [
+    {
+      "protection_fa": "ورق فولادی گالوانیزه به ضخامت اسمی حداقل ۰٫۶ میلی‌متر که روی عایق پشم شیشه یا پشم سنگ به ضخامت ۲۵ میلی‌متر قرار گیرد و به فاصله ۲۵ میلی‌متر از مواد و مصالح سوختنی نصب شود.",
+      "above": [
+        450,
+        230,
+        120,
+        80
+      ],
+      "below_or_vertical": [
+        300,
+        150,
+        80,
+        80
+      ],
+      "properties": {
+        "sheet_mm": 0.6,
+        "layers": 1,
+        "insulation_mm": 25,
+        "clearance_from_combustible_mm": 25
+      }
+    },
+    {
+      "protection_fa": "ورق فولادی گالوانیزه به ضخامت اسمی حداقل ۰٫۶ میلی‌متر که به فاصله ۲۵ میلی‌متر از مواد و مصالح سوختنی نصب شود.",
+      "above": [
+        450,
+        230,
+        120,
+        80
+      ],
+      "below_or_vertical": [
+        300,
+        150,
+        80,
+        50
+      ],
+      "properties": {
+        "sheet_mm": 0.6,
+        "layers": 1,
+        "clearance_from_combustible_mm": 25
+      }
+    },
+    {
+      "protection_fa": "دو لایه از ورق فولادی گالوانیزه به ضخامت اسمی حداقل ۰٫۶ میلی‌متر که با فاصله هوایی ۲۵ میلی‌متر قرار گیرند و به فاصله ۲۵ میلی‌متر از مواد و مصالح سوختنی نصب شوند.",
+      "above": [
+        450,
+        230,
+        120,
+        80
+      ],
+      "below_or_vertical": [
+        300,
+        150,
+        80,
+        80
+      ],
+      "properties": {
+        "sheet_mm": 0.6,
+        "layers": 2,
+        "interlayer_air_gap_mm": 25,
+        "clearance_from_combustible_mm": 25
+      }
+    },
+    {
+      "protection_fa": "دو لایه از ورق فولادی گالوانیزه به ضخامت اسمی حداقل ۰٫۶ میلی‌متر که بین آن‌ها عایق پشم شیشه به ضخامت ۲۵ میلی‌متر قرار گیرد و به فاصله ۲۵ میلی‌متر از مواد و مصالح سوختنی نصب شوند.",
+      "above": [
+        450,
+        230,
+        120,
+        80
+      ],
+      "below_or_vertical": [
+        300,
+        150,
+        80,
+        80
+      ],
+      "properties": {
+        "sheet_mm": 0.6,
+        "layers": 2,
+        "insulation_mm": 25,
+        "clearance_from_combustible_mm": 25
+      }
+    },
+    {
+      "protection_fa": "عایق تخته‌ای به ضخامت ۱۲ میلی‌متر که روی عایق پشم شیشه یا پشم سنگ به ضخامت ۲۵ میلی‌متر قرار گیرد و بلافاصله بعد از مواد و مصالح سوختنی نصب شود.",
+      "above": [
+        600,
+        300,
+        150,
+        100
+      ],
+      "below_or_vertical": [
+        450,
+        230,
+        120,
+        80
+      ],
+      "properties": {
+        "board_mm": 12,
+        "insulation_mm": 25,
+        "clearance_from_combustible_mm": 0
+      }
+    },
+    {
+      "protection_fa": "تیغه آجری به ضخامت ۹۰ میلی‌متر که به فاصله ۲۵ میلی‌متر از دیواری با مواد و مصالح سوختنی نصب شود.",
+      "above": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "below_or_vertical": [
+        300,
+        150,
+        150,
+        150
+      ],
+      "properties": {
+        "brick_mm": 90,
+        "clearance_from_combustible_mm": 25
+      }
+    },
+    {
+      "protection_fa": "تیغه آجری به ضخامت ۹۰ میلی‌متر که بلافاصله بعد از دیواری با مواد و مصالح سوختنی نصب شود.",
+      "above": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "below_or_vertical": [
+        600,
+        300,
+        150,
+        120
+      ],
+      "properties": {
+        "brick_mm": 90,
+        "clearance_from_combustible_mm": 0
+      }
+    }
+  ],
+  "conversions_as_printed": {
+    "mm_to_inch": 0.0394
+  },
+  "review_notes": [
+    "ترتیب آرایه‌ها مطابق فاصله بدون محافظ ۹۰۰، ۴۵۰، ۲۳۰، ۱۵۰ است. خط تیره به null تبدیل شده است. شماره صفحه از پایین تصویر ۱۹۸ خوانده شد اما با فهرست قبلی ناسازگار است؛ نیازمند تأیید."
+  ],
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
