@@ -70,7 +70,38 @@
       "title_fa": "کانال‌کشی",
       "start_page": 65,
       "directory": "Chapter-06-Ductwork",
-      "tables": []
+      "tables": [
+        {
+          "id": "14-6-3-1-a-6",
+          "rows": 5,
+          "file": "table-14-6-3-1-a-6.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-6-3-2-b",
+          "rows": 4,
+          "file": "table-14-6-3-2-b.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-6-3-2-p",
+          "rows": 6,
+          "file": "table-14-6-3-2-p.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-6-7-3-a",
+          "rows": 4,
+          "file": "table-14-6-7-3-a.json",
+          "verification": "pending_user_review"
+        },
+        {
+          "id": "14-6-7-4-a",
+          "rows": 3,
+          "file": "table-14-6-7-4-a.json",
+          "verification": "pending_user_review"
+        }
+      ]
     },
     {
       "chapter": 7,
@@ -157,6 +188,6 @@
       "directory": "Appendix-02-Glossary"
     }
   ],
-  "total_tables": 5,
-  "total_rows": 55
+  "total_tables": 10,
+  "total_rows": 77
 }
