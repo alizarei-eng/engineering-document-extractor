@@ -1,0 +1,108 @@
+{
+  "id": "14-6-3-2-p",
+  "original_suffix": "پ",
+  "page": null,
+  "title_fa": "کمترین ضخامت ورق فولادی برای ساخت کانال هوا با مقطع دایره با کلاس فشار تا ۵۰۰ پاسکال",
+  "max_pressure_class_pa": 500,
+  "max_pressure_class_inwg": 2,
+  "rows": [
+    {
+      "diameter_mm": {
+        "min_exclusive": null,
+        "max_inclusive": 200
+      },
+      "diameter_inch": {
+        "min": null,
+        "max": 8,
+        "min_inclusive": true,
+        "max_inclusive": true
+      },
+      "spiral_seam_thickness_mm": 0.5,
+      "longitudinal_seam_thickness_mm": 0.6
+    },
+    {
+      "diameter_mm": {
+        "min_exclusive": 200,
+        "max_inclusive": 600
+      },
+      "diameter_inch": {
+        "min": 9,
+        "max": 24,
+        "min_inclusive": true,
+        "max_inclusive": true
+      },
+      "spiral_seam_thickness_mm": 0.6,
+      "longitudinal_seam_thickness_mm": 0.75
+    },
+    {
+      "diameter_mm": {
+        "min_exclusive": 600,
+        "max_inclusive": 900
+      },
+      "diameter_inch": {
+        "min": 25,
+        "max": 36,
+        "min_inclusive": true,
+        "max_inclusive": true
+      },
+      "spiral_seam_thickness_mm": 0.75,
+      "longitudinal_seam_thickness_mm": 1
+    },
+    {
+      "diameter_mm": {
+        "min_exclusive": 900,
+        "max_inclusive": 1200
+      },
+      "diameter_inch": {
+        "min": 37,
+        "max": 48,
+        "min_inclusive": true,
+        "max_inclusive": true
+      },
+      "spiral_seam_thickness_mm": null,
+      "longitudinal_seam_thickness_mm": 1
+    },
+    {
+      "diameter_mm": {
+        "min_exclusive": 1200,
+        "max_inclusive": 1800
+      },
+      "diameter_inch": {
+        "min": 49,
+        "max": 72,
+        "min_inclusive": true,
+        "max_inclusive": true
+      },
+      "spiral_seam_thickness_mm": null,
+      "longitudinal_seam_thickness_mm": 1.25
+    },
+    {
+      "diameter_mm": {
+        "min_exclusive": 1800,
+        "max_inclusive": null
+      },
+      "diameter_inch": {
+        "min": 72,
+        "max": null,
+        "min_inclusive": false,
+        "max_inclusive": true
+      },
+      "spiral_seam_thickness_mm": null,
+      "longitudinal_seam_thickness_mm": 1.5
+    }
+  ],
+  "steel_types_fa": [
+    "گالوانیزه",
+    "زنگ‌ناپذیر"
+  ],
+  "related_requirements_fa": [
+    "برای کلاس فشار بالاتر ضخامت طبق استانداردهای بند ۱۴-۶-۳-۲ الف محاسبه شود.",
+    "فیتینگ‌های فلزی مانند زانو، سه‌راه و تبدیل مطابق همان استانداردها ساخته شوند."
+  ],
+  "review_notes": [
+    "شماره صفحه در تصویر دیده نمی‌شود؛ احتمالاً ۷۰. علامت خط تیره در ستون اسپیرال به null تبدیل شده و صفر نیست."
+  ],
+  "chapter": 6,
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
