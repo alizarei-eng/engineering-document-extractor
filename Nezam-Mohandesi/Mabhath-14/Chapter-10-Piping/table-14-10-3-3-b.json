@@ -1,0 +1,88 @@
+{
+  "chapter": 10,
+  "id": "14-10-3-3-b",
+  "original_suffix": "ب",
+  "title_fa": "لوله‌های فولادی سیاه و مسی برای تأسیسات مکانیکی ساختمان",
+  "page": null,
+  "source": "user photograph IMG_5690.jpeg",
+  "verification": "pending_user_review",
+  "rows": [
+    {
+      "material_fa": "فولادی سیاه",
+      "material": "black_steel",
+      "nominal_size_fa": "تا ۶ اینچ (۱۵۰ میلی‌متر)",
+      "nominal_mm": {
+        "min_exclusive": null,
+        "max_inclusive": 150
+      },
+      "nominal_inch": {
+        "min_exclusive": null,
+        "max_inclusive": 6
+      },
+      "national": [
+        "423",
+        "9330",
+        "6771"
+      ],
+      "iso": "65",
+      "en": "10255",
+      "ansi_astm": "A53-A106"
+    },
+    {
+      "material_fa": "فولادی سیاه",
+      "material": "black_steel",
+      "nominal_size_fa": "بالاتر از ۶ اینچ (۱۵۰ میلی‌متر)",
+      "nominal_mm": {
+        "min_exclusive": 150,
+        "max_inclusive": null
+      },
+      "nominal_inch": {
+        "min_exclusive": 6,
+        "max_inclusive": null
+      },
+      "national": [
+        "9330",
+        "6771"
+      ],
+      "iso": "4200",
+      "en": "10220",
+      "ansi_astm": "A53-A106"
+    },
+    {
+      "material_fa": "مسی",
+      "material": "copper",
+      "nominal_size_fa": "تا ۲ اینچ (۵۰ میلی‌متر)",
+      "nominal_mm": {
+        "min_exclusive": null,
+        "max_inclusive": 50
+      },
+      "nominal_inch": {
+        "min_exclusive": null,
+        "max_inclusive": 2
+      },
+      "national": null,
+      "iso": "274",
+      "en": "1057",
+      "ansi_astm": "B88"
+    }
+  ],
+  "related_requirements_fa": {
+    "black_steel": [
+      "در لوله‌کشی سیستم‌های آب گرم‌کننده، بخار و چگالیده بخار، کاربرد لوله فولادی گالوانیزه مجاز نیست.",
+      "در شرایطی که لوله در محیط خورنده نصب می‌شود یا در معرض ضربات فیزیکی قرار می‌گیرد و یا در صورت خم کردن، لوله باید از نوع بی‌درز باشد.",
+      "در صورتی که اتصال لوله به لوله، یا لوله به فیتینگ از نوع دنده‌ای است، در هر مورد، حداکثر فشار کار مجاز لوله‌کشی باید با استفاده از روش‌هایی که در استاندارد مربوط مقرر شده، محاسبه شود."
+    ],
+    "copper": [
+      "در لوله‌کشی تأسیسات گرمایی و سرمایی با لوله مسی، فقط لوله‌های بی‌درز با قطر خارجی حداکثر تا ۵۴ میلی‌متر (۲ اینچ)، کاربرد مجاز دارد.",
+      "در لوله‌کشی تأسیسات گرمایی با دمای کار بیش از ۱۲۰ درجه سلسیوس، نباید از لوله مسی استفاده کرد."
+    ]
+  },
+  "copper_constraints": {
+    "seamless_required": true,
+    "max_outer_diameter_mm": 54,
+    "max_heating_operating_temperature_c": 120
+  },
+  "review_notes": [
+    "شماره صفحه دیده نمی‌شود. بند بعدی لوله مسی در پایین تصویر ناقص است و استخراج نشده. بخشی از عبارت دمای بند دوم زیر انگشت قرار دارد؛ مقدار سلسیوس خوانا است. شناسه‌های استاندارد مطابق چاپ هستند و اعتبار جاری آنها بررسی نشده است."
+  ]
+}
