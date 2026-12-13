@@ -1,0 +1,140 @@
+{
+  "chapter": 12,
+  "id": "14-12-3-6-p",
+  "original_suffix": "پ",
+  "title_fa": "استانداردهای انتخاب اجزای لوله‌کشی سوخت مایع",
+  "rows": [
+    {
+      "component_fa": "لوله",
+      "type_fa": "فولادی سیاه درزدار",
+      "international": [
+        "ISO 65 (وزن متوسط)"
+      ],
+      "european": [
+        "BS EN10255 (وزن متوسط)"
+      ],
+      "american": [
+        "ASTM A53",
+        "ASTM A106",
+        "ASTM A254",
+        "ASTM A539"
+      ],
+      "national": [
+        "ISIRI 423"
+      ],
+      "notes_fa": "در لوله‌کشی فولادی سیاه"
+    },
+    {
+      "component_fa": "لوله",
+      "type_fa": "مسی یا آلیاژهای مس",
+      "international": null,
+      "european": [
+        "DIN EN 1057",
+        "BS 61"
+      ],
+      "american": [
+        "ASTM B43",
+        "ASTM B302",
+        "ASTM B75",
+        "ASTM B88"
+      ],
+      "national": null,
+      "notes_fa": "در لوله‌کشی مسی"
+    },
+    {
+      "component_fa": "فیتینگ",
+      "type_fa": "فولادی جوشی",
+      "international": [
+        "ISO 3419"
+      ],
+      "european": null,
+      "american": null,
+      "national": null,
+      "notes_fa": "در لوله‌کشی فولادی سیاه"
+    },
+    {
+      "component_fa": "فیتینگ",
+      "type_fa": "فولادی دنده‌ای",
+      "international": [
+        "ISO 4145"
+      ],
+      "european": null,
+      "american": null,
+      "national": null,
+      "notes_fa": "در لوله‌کشی فولادی سیاه"
+    },
+    {
+      "component_fa": "فیتینگ",
+      "type_fa": "چدن چکش‌خوار",
+      "international": [
+        "ISO 49"
+      ],
+      "european": null,
+      "american": null,
+      "national": null,
+      "notes_fa": "در لوله‌کشی فولادی سیاه"
+    },
+    {
+      "component_fa": "فیتینگ",
+      "type_fa": "مسی",
+      "international": [
+        "ISO 2016"
+      ],
+      "european": [
+        "DIN EN 1254-1,2,5,6"
+      ],
+      "american": null,
+      "national": null,
+      "notes_fa": "در لوله‌کشی مسی"
+    },
+    {
+      "component_fa": "اتصال",
+      "type_fa": "دنده‌ای",
+      "international": [
+        "ISO 7-1"
+      ],
+      "european": [
+        "DIN 5156",
+        "DIN 5157",
+        "EN-10226"
+      ],
+      "american": null,
+      "national": null,
+      "notes_fa": "در لوله‌کشی فولادی سیاه"
+    },
+    {
+      "component_fa": "اتصال",
+      "type_fa": "جوشی",
+      "international": null,
+      "european": [
+        "DIN 1910-100",
+        "DIN EN 14610",
+        "DIN 1910-11",
+        "BS 2633"
+      ],
+      "american": null,
+      "national": null,
+      "notes_fa": "در لوله‌کشی فولادی سیاه"
+    },
+    {
+      "component_fa": "اتصال",
+      "type_fa": "لحیم‌کاری",
+      "international": [
+        "ISO 2016"
+      ],
+      "european": [
+        "EN 1254-1"
+      ],
+      "american": null,
+      "national": null,
+      "notes_fa": "در لوله‌کشی مسی"
+    }
+  ],
+  "related_requirements_fa": [
+    "اتصال باید برای شرایط کار طراحی سیستم مناسب و آب‌بند و متناسب با نوع سوخت مایع باشد.",
+    "اتصال لوله‌کشی فولادی و مسی مطابق یکی از استانداردهای جدول باشد."
+  ],
+  "page": null,
+  "source": "user photographs",
+  "verification": "pending_user_review"
+}
